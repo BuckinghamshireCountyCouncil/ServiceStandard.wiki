@@ -1,5 +1,7 @@
 Discovery assessment
 
+The assessment presentation is available on [Google Slides](https://drive.google.com/open?id=0B0tr28lhzP30T3NJZHVtblBOeUE)
+
 Alpha assessment
 
 Maintain my Street
